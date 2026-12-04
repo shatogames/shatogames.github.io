@@ -1,0 +1,2 @@
+# app-ads.txt for shatogames.github.io
+# AppLovin "App-ads.txt Info" lines go here after the AppLovin account is set up (plan Faz B, step 6).
